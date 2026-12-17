@@ -1,0 +1,26 @@
+# Core data manipulation and numerical computing
+pandas==2.2.3
+numpy==2.1.0
+
+# Machine learning
+scikit-learn==1.6.1
+xgboost==2.1.4
+joblib==1.4.0
+
+# Data collection
+yfinance==1.8.0
+
+# Visualization
+plotly==5.22.0
+
+# Application framework
+streamlit>=1.40.0
+
+# Configuration
+PyYAML>=6.0.2
+
+# Testing
+pytest>=8.2.0
+
+# Logging and environment
+python-dotenv==1.0.0
